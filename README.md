@@ -1,16 +1,28 @@
-# React + Vite
+# Gym Timer & Deep Focus App 🏋️‍♂️⏱️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación web moderna y elegante diseñada para ayudarte a cronometrar tus tiempos de descanso durante tus entrenamientos de gimnasio y tus sesiones de enfoque profundo (técnica Pomodoro).
 
-Currently, two official plugins are available:
+## Características principales ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Modos de Temporizador Ajustables**: 
+  - Tiempos de descanso para gimnasio: **45s**, **60s**, **90s**, **120s** (con temática verde vibrante).
+  - Enfoque profundo: **25 min** y **50 min** (con temática naranja de alta energía).
+- **Interfaz Fluida e Intuitiva**: Diseñada con una estética moderna, transiciones suaves y colores interactivos según el modo seleccionado.
+- **Control Sencillo**: Botones grandes e intuitivos para pausar, iniciar y reiniciar el temporizador.
 
-## React Compiler
+## Tecnologías Utilizadas 🚀
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** para la interfaz interactiva.
+- **Vite** para un desarrollo ultrarrápido.
+- **CSS3 Vainilla** para un diseño personalizado, responsive y moderno.
 
-## Expanding the ESLint configuration
+## Cómo ejecutar localmente 💻
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+2. Inicia el servidor de desarrollo:
+   ```bash
+   npm run dev
+   ```
